@@ -88,7 +88,7 @@ export function About() {
                 backend engineering, infrastructure, and system design
               </span>
               , while still being comfortable building modern frontends when
-              needed. I'm especially interested in understanding how services
+              needed. I&apos;m especially interested in understanding how services
               communicate, how systems behave under load, and what makes
               software reliable in production.
             </p>

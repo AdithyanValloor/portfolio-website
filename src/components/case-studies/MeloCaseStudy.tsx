@@ -20,13 +20,14 @@ import {
 } from "react-icons/si";
 
 import { Network } from "lucide-react";
-import { HeroButton } from "../sections/Hero";
+
 import { Icons } from "../ui/Icons";
 import CaseStudyNav from "./CaseStudyNav";
 import { BackToTop } from "../ui/BackToTop";
 import MeloArchitecture from "./MeloArchitecture";
 import MeloDeploymentCycle from "./MeloDeploymentCycle";
 import Image from "next/image";
+import { HeroButton } from "../ui/Button";
 
 const technologies = [
   { name: "Node.js", Icon: SiNodedotjs, color: "#68A063" },

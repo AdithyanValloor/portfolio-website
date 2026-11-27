@@ -1,7 +1,7 @@
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Section } from "@/components/ui/Section";
 import { Mail, ArrowUpRight } from "lucide-react";
-import { SiDiscord, SiInstagram, SiWhatsapp } from "react-icons/si";
+import { SiDiscord, SiWhatsapp, SiX } from "react-icons/si";
 
 const contactLinks = [
   {
@@ -10,6 +10,13 @@ const contactLinks = [
     href: "mailto:vallooradithyan@gmail.com",
     icon: Mail,
     hoverClass: "group-hover:text-[#EA4335]",
+  },
+  {
+    label: "X",
+    value: "ValloorAdithyan",
+    href: "https://x.com/ValloorAdithyan",
+    icon: SiX,
+    hoverClass: "group-hover:text-white",
   },
   {
     label: "WhatsApp",
@@ -24,13 +31,6 @@ const contactLinks = [
     href: "https://discord.com/users/1254640539916046419",
     icon: SiDiscord,
     hoverClass: "group-hover:text-[#5865F2]",
-  },
-  {
-    label: "Instagram",
-    value: "@adithyan_valloor",
-    href: "https://instagram.com/adithyan_valloor",
-    icon: SiInstagram,
-    hoverClass: "group-hover:text-[#E4405F]",
   },
 ];
 
@@ -65,7 +65,7 @@ export function Contact() {
       md:text-6xl
     "
           >
-            Let's connect<span className="text-accent">.</span>
+            Let&apos;s connect<span className="text-accent">.</span>
           </h2>
 
           <p

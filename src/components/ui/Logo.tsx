@@ -42,8 +42,8 @@ export function Logo({ handleNavClick }:LogoProps) {
           className="
             absolute inset-0
             z-10
-            rounded-full
-            border-y border-accent/70
+            rounded-3xl
+            border-y border-accent
             pointer-events-none
             "
           animate={{ rotate: 360 }}
@@ -76,7 +76,7 @@ export function Logo({ handleNavClick }:LogoProps) {
         className="
       whitespace-nowrap
       font-display
-      text-[15px]
+      text-[14px]
       font-medium
       tracking-[-0.01em]
       leading-none
